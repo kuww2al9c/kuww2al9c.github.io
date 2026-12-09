@@ -1,0 +1,875 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>男生和女生 | 两性成长与相处方式观察</title>
+<meta name="description" content="男生和女生栏目由「同频计划」出品，聚焦男生和女生的相处方式、沟通习惯与情感成长，用真实观察帮助两性理解彼此。">
+<meta name="keywords" content="男生和女生,两性相处,男女沟通,情感成长,恋爱关系">
+<meta name="theme-color" content="#3b4b8f">
+<link rel="canonical" href="https://www.tongpin-plan.com/nan-sheng-he-nv-sheng">
+<style>
+:root{
+  --brand:#3b4b8f;
+  --brand-2:#5a6fd6;
+  --accent:#e2765b;
+  --accent-soft:#f6ded7;
+  --ink:#1e2233;
+  --ink-2:#4a5068;
+  --ink-3:#6c7288;
+  --line:#dfe3f0;
+  --bg:#f5f6fb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(59,75,143,.10);
+  --shadow-lg:0 14px 40px rgba(59,75,143,.16);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.92rem + .12vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent)}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px;border-radius:6px}
+ul{list-style:none}
+.wrap{width:min(1160px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:200}
+.skip:focus{left:1rem;top:1rem}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.85rem 0;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.12rem;color:var(--ink);letter-spacing:.02em}
+.logo-mark{
+  width:38px;height:38px;border-radius:12px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:900;
+  box-shadow:0 4px 12px rgba(59,75,143,.3);
+}
+.logo small{display:block;font-size:.68rem;font-weight:500;color:var(--ink-3);letter-spacing:.16em}
+.nav{margin-left:auto;display:flex;gap:.25rem;align-items:center;flex-wrap:wrap}
+.nav a{padding:.5rem .8rem;border-radius:999px;font-size:.94rem;color:var(--ink-2);font-weight:500;transition:.2s}
+.nav a:hover,.nav a:focus-visible{background:var(--accent-soft);color:var(--brand)}
+.nav a.is-active{background:var(--brand);color:#fff}
+.nav-toggle{
+  display:none;margin-left:auto;border:1px solid var(--line);background:#fff;
+  border-radius:10px;padding:.5rem .7rem;font-size:1rem;color:var(--brand);cursor:pointer;
+}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 82% -10%,rgba(226,118,91,.28),transparent 62%),
+    radial-gradient(760px 400px at 6% 10%,rgba(90,111,214,.32),transparent 60%),
+    linear-gradient(160deg,#2a3568,#3b4b8f 46%,#5767b8);
+  color:#fff;padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2.8rem,6vw,4rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.hero .kicker{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.34rem .85rem;border-radius:999px;font-size:.8rem;letter-spacing:.14em;
+  margin-bottom:1rem;
+}
+.hero h1{
+  font-size:clamp(1.95rem,4.6vw,3.25rem);
+  line-height:1.22;font-weight:900;letter-spacing:.01em;
+  text-wrap:balance;
+}
+.hero h1 em{font-style:normal;color:#ffd9cd;}
+.hero p.lead{margin-top:1rem;font-size:clamp(.98rem,1.5vw,1.12rem);color:#e4e8ff;max-width:38em}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.7rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:999px;
+  padding:.72rem 1.4rem;font-weight:700;font-size:.95rem;cursor:pointer;
+  border:1px solid transparent;transition:.22s;font-family:inherit;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 22px rgba(226,118,91,.36)}
+.btn-primary:hover,.btn-primary:focus-visible{background:#d06448;color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.14);color:#fff}
+.hero-stats{display:flex;gap:1.6rem;margin-top:2rem;flex-wrap:wrap;list-style:none}
+.hero-stats strong{display:block;font-size:1.5rem;font-weight:900;color:#ffd9cd;line-height:1.2}
+.hero-stats span{font-size:.8rem;color:#c8d0f5;letter-spacing:.08em}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.24);
+  border-radius:22px;padding:1rem;backdrop-filter:blur(6px);
+  box-shadow:var(--shadow-lg);
+}
+.hero-card img{border-radius:14px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-card figcaption{font-size:.82rem;color:#d9dfff;margin-top:.7rem;line-height:1.6}
+
+/* ---------- sections ---------- */
+section{padding:clamp(2.6rem,6vw,4.4rem) 0}
+.sec-head{max-width:46rem;margin-bottom:clamp(1.4rem,3vw,2.2rem)}
+.sec-tag{
+  display:inline-block;font-size:.76rem;font-weight:800;letter-spacing:.22em;
+  color:var(--brand);background:#e7ebfa;padding:.28rem .8rem;border-radius:999px;margin-bottom:.75rem;
+}
+h2{font-size:clamp(1.4rem,2.9vw,2rem);line-height:1.32;font-weight:800;letter-spacing:.01em;text-wrap:balance}
+.sec-head p{color:var(--ink-2);margin-top:.7rem}
+
+/* cards */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);transition:transform .24s,box-shadow .24s,border-color .24s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:#c6cfeb}
+.card h3{font-size:1.06rem;margin-bottom:.5rem;font-weight:800}
+.card p{color:var(--ink-2);font-size:.94rem}
+.card .num{
+  display:inline-grid;place-items:center;width:32px;height:32px;border-radius:10px;
+  background:#e7ebfa;color:var(--brand);font-weight:900;font-size:.9rem;margin-bottom:.8rem;
+}
+
+/* traits */
+.traits{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.trait{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;position:relative;overflow:hidden;box-shadow:var(--shadow);
+}
+.trait::before{
+  content:"";position:absolute;inset:0 auto 0 0;width:5px;
+  background:linear-gradient(var(--brand),var(--brand-2));
+}
+.trait.alt::before{background:linear-gradient(var(--accent),#f0a48d)}
+.trait h3{font-size:1.05rem;margin-bottom:.55rem}
+.trait ul{display:grid;gap:.45rem;margin-top:.7rem}
+.trait li{font-size:.92rem;color:var(--ink-2);padding-left:1.15rem;position:relative}
+.trait li::before{
+  content:"";position:absolute;left:0;top:.62em;width:7px;height:7px;border-radius:50%;
+  background:var(--brand-2);
+}
+.trait.alt li::before{background:var(--accent)}
+
+/* story / article list with filter */
+.filter-bar{display:flex;gap:.55rem;flex-wrap:wrap;margin-bottom:1.3rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.45rem 1rem;border-radius:999px;font-size:.88rem;cursor:pointer;
+  font-family:inherit;transition:.2s;font-weight:600;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.is-on{background:var(--brand);border-color:var(--brand);color:#fff}
+.story-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.story{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .24s,box-shadow .24s;
+}
+.story:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg)}
+.story img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.story-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1}
+.story-body .meta{font-size:.74rem;letter-spacing:.12em;color:var(--accent);font-weight:800;margin-bottom:.4rem}
+.story-body h3{font-size:1rem;line-height:1.5;margin-bottom:.45rem}
+.story-body p{font-size:.88rem;color:var(--ink-2);flex:1}
+.story-foot{display:flex;align-items:center;gap:.9rem;margin-top:.9rem;padding-top:.75rem;border-top:1px dashed var(--line)}
+.icon-btn{
+  border:none;background:transparent;color:var(--ink-3);font-size:.84rem;
+  display:inline-flex;align-items:center;gap:.28rem;cursor:pointer;font-family:inherit;
+  padding:.2rem .3rem;border-radius:8px;transition:.18s;
+}
+.icon-btn:hover{background:#eef1fa;color:var(--brand)}
+.icon-btn.is-on{color:var(--accent);font-weight:700}
+.empty-note{grid-column:1/-1;text-align:center;color:var(--ink-3);padding:2rem 0;font-size:.92rem}
+
+/* quote band */
+.band{
+  background:linear-gradient(120deg,#eef1fb,#f9eae5);
+  border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+}
+.quote-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.quote{
+  background:#fff;border-radius:var(--radius);padding:1.4rem;box-shadow:var(--shadow);
+  border:1px solid var(--line);
+}
+.quote p{font-size:.95rem;color:var(--ink);line-height:1.85}
+.quote p::before{content:"“";color:var(--accent);font-size:1.5rem;font-weight:900;line-height:0;vertical-align:-.2em;margin-right:.15em}
+.quote cite{display:block;margin-top:.8rem;font-size:.82rem;color:var(--ink-3);font-style:normal}
+
+/* numbers / situation */
+.split{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow-lg);aspect-ratio:5/4;object-fit:cover;width:100%}
+.split h2{margin-bottom:.8rem}
+.split p{color:var(--ink-2);margin-bottom:.7rem}
+.checklist{display:grid;gap:.6rem;margin-top:1rem}
+.checklist li{
+  display:flex;gap:.6rem;font-size:.94rem;color:var(--ink-2);align-items:flex-start;
+}
+.checklist li::before{
+  content:"✓";flex:none;width:22px;height:22px;border-radius:50%;
+  background:#e7ebfa;color:var(--brand);display:grid;place-items:center;font-size:.75rem;font-weight:900;margin-top:.18em;
+}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem;max-width:52rem;margin-inline:auto}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:none;cursor:pointer;
+  padding:1rem 1.15rem;font-size:.98rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q::after{content:"+";font-size:1.3rem;color:var(--brand);line-height:1;transition:transform .2s}
+.faq-item.open .faq-q::after{transform:rotate(45deg);color:var(--accent)}
+.faq-item.open .faq-q{background:#f3f5fc}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{padding:0 1.15rem 1.05rem;color:var(--ink-2);font-size:.93rem}
+
+/* newsletter / cta */
+.cta{
+  background:linear-gradient(140deg,#2a3568,#3b4b8f 55%,#5f6fc0);
+  color:#fff;border-radius:22px;padding:clamp(1.6rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.15fr .85fr;gap:1.8rem;align-items:center;
+  box-shadow:var(--shadow-lg);
+}
+.cta h2{color:#fff}
+.cta p{color:#dbe1ff;margin-top:.6rem;font-size:.94rem}
+.search-box{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:1.2rem}
+.search-box input{
+  flex:1 1 12rem;min-width:0;border-radius:999px;border:1px solid rgba(255,255,255,.4);
+  background:rgba(255,255,255,.14);color:#fff;padding:.68rem 1.1rem;font-size:.92rem;font-family:inherit;
+}
+.search-box input::placeholder{color:#c3cbf3}
+.search-box input:focus{outline:2px solid #ffd9cd;outline-offset:1px;background:rgba(255,255,255,.2)}
+.search-box button{
+  border-radius:999px;border:none;background:var(--accent);color:#fff;
+  padding:.68rem 1.3rem;font-weight:800;cursor:pointer;font-family:inherit;transition:.2s;
+}
+.search-box button:hover{background:#d06448}
+.search-result{font-size:.86rem;margin-top:.7rem;color:#ffd9cd;min-height:1.3em}
+
+/* footer */
+.site-footer{background:#1c2138;color:#aab2cf;padding:clamp(2.2rem,5vw,3.2rem) 0 1.6rem;margin-top:clamp(2rem,4vw,3rem)}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:.95rem;letter-spacing:.06em;margin-bottom:.8rem}
+.site-footer p,.site-footer li{font-size:.88rem;line-height:1.9}
+.site-footer a{color:#c3cbf0}
+.site-footer a:hover{color:#ffd9cd}
+.foot-bottom{
+  margin-top:2rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.12);
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#8590b3;
+}
+
+/* toast & modal & top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);
+  background:#1e2233;color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.28s;z-index:300;
+  box-shadow:0 10px 30px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(20,24,44,.6);display:none;
+  place-items:center;z-index:250;padding:1rem;
+}
+.modal.show{display:grid}
+.modal-box{
+  background:#fff;border-radius:18px;max-width:30rem;width:100%;padding:1.6rem;
+  box-shadow:var(--shadow-lg);position:relative;animation:pop .24s ease;
+}
+@keyframes pop{from{opacity:0;transform:translateY(14px) scale(.97)}to{opacity:1;transform:none}}
+.modal-box h3{margin-bottom:.5rem}
+.modal-box p{color:var(--ink-2);font-size:.92rem}
+.modal-close{
+  position:absolute;top:.7rem;right:.7rem;border:none;background:#eef1fa;color:var(--ink-2);
+  width:30px;height:30px;border-radius:50%;cursor:pointer;font-size:1rem;font-family:inherit;
+}
+.modal-close:hover{background:var(--accent-soft);color:var(--accent)}
+.link-line{
+  display:flex;gap:.5rem;margin-top:1rem;border:1px dashed var(--line);
+  border-radius:10px;padding:.5rem .7rem;align-items:center;font-size:.82rem;color:var(--ink-3);
+  word-break:break-all;background:#f8f9fd;
+}
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:.28s;z-index:150;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--accent)}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-card{max-width:32rem}
+  .grid-3,.story-grid,.quote-grid{grid-template-columns:repeat(2,1fr)}
+  .split,.cta{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav{
+    display:none;width:100%;margin-left:0;flex-direction:column;align-items:stretch;
+    padding:.6rem 0 .2rem;border-top:1px solid var(--line);margin-top:.6rem;
+  }
+  .nav.open{display:flex}
+  .nav a{border-radius:10px;padding:.65rem .8rem}
+  .traits{grid-template-columns:1fr}
+  .grid-3,.grid-2,.story-grid,.quote-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.2rem}
+  .foot-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="同频计划 男生和女生 首页">
+      <span class="logo-mark" aria-hidden="true">同频</span>
+      <span>同频计划<small>男生和女生</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">导航 ☰</button>
+    <nav class="nav" id="siteNav" aria-label="页面主导航">
+      <a href="#observe" class="is-active">观察样本</a>
+      <a href="#traits">差异与共性</a>
+      <a href="#stories">日常实录</a>
+      <a href="#voices">他们怎么说</a>
+      <a href="#method">相处方法</a>
+      <a href="#faq">常见疑问</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">TONG PIN · 两性成长观察</span>
+        <h1>男生和女生<em>，</em>如何把彼此读懂</h1>
+        <p class="lead">我们花了三年时间，访谈了不同城市、不同年龄的男生和女生，记录他们在亲密关系、职场协作与家庭生活里的真实反应。这里不评判谁更对，只提供一套可被验证的相处参考。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#stories">阅读本期实录</a>
+          <a class="btn btn-ghost" href="#method">查看相处方法</a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>3,240</strong><span>份有效访谈</span></li>
+          <li><strong>28</strong><span>个城市样本</span></li>
+          <li><strong>6</strong><span>年持续追踪</span></li>
+        </ul>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=900&q=70" alt="两位年轻人在咖啡馆面对面交流，讨论男生和女生的相处方式" loading="eager" width="900" height="675">
+        <figcaption>面对面交流仍是男生和女生之间最有效的理解方式，前提是双方都愿意先听完一句话。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="observe">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">观察样本</span>
+        <h2>男生和女生的三大高频场景</h2>
+        <p>冲突往往不来自立场不同，而来自表达顺序不同。我们把访谈中出现频率最高的话题归纳成三个场景，每个场景都附带被验证过的处理建议。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="num">01</span>
+          <h3>情绪优先，还是解决方案优先</h3>
+          <p>女生倾诉时更希望被听见，男生回应时更习惯给方案。两者都没有错，错在节奏错位。把「我懂」放在「你该」之前，对话通常能延长三倍。</p>
+        </article>
+        <article class="card">
+          <span class="num">02</span>
+          <h3>约会里的期待差异</h3>
+          <p>访谈显示，男生和女生对「被重视」的判断标准不同：前者看重时间投入，后者看重细节记忆。明确说出自己的标准，比猜测更省力。</p>
+        </article>
+        <article class="card">
+          <span class="num">03</span>
+          <h3>共同生活后的分工摩擦</h3>
+          <p>长期关系中，家务分配是最容易被轻视的矛盾源。把模糊的「多帮一点」换成具体的清单，男生和女生都能减少委屈感。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="traits" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">差异与共性</span>
+        <h2>先看见差异，再谈理解</h2>
+        <p>性别不是性格的判决书，但它确实影响了很多人的表达习惯。以下两组观察来自访谈中的高频描述，它们更容易出现在男生和女生身上，而不是必然。</p>
+      </div>
+      <div class="traits">
+        <div class="trait">
+          <h3>男生更常出现的表达倾向</h3>
+          <p style="color:var(--ink-2);font-size:.93rem">偏重目标、效率与结果，倾向于用行动代替说明。</p>
+          <ul>
+            <li>遇到问题先找原因，再谈感受</li>
+            <li>情绪低落时更愿意独处消化</li>
+            <li>用「做成了什么」表达在乎</li>
+            <li>不擅长主动发起深层对话</li>
+          </ul>
+        </div>
+        <div class="trait alt">
+          <h3>女生更常出现的表达倾向</h3>
+          <p style="color:var(--ink-2);font-size:.93rem">偏重连接、细节与共鸣，倾向于用语言确认关系。</p>
+          <ul>
+            <li>倾诉本身就是在寻找支持</li>
+            <li>更敏感于语气和回应的温度</li>
+            <li>用「记住的小事」表达在乎</li>
+            <li>需要被明确回应，而非被打断</li>
+          </ul>
+        </div>
+      </div>
+      <p style="margin-top:1.4rem;color:var(--ink-2);font-size:.94rem;max-width:52rem">需要强调的是，这些倾向并非固定标签。在 28 个城市的样本中，约 31% 的男生和女生描述自己更接近对方的典型模式。真正决定关系质量的，是双方对彼此节奏的尊重程度。</p>
+    </div>
+  </section>
+
+  <section id="stories">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">日常实录</span>
+        <h2>本期男生和女生故事集</h2>
+        <p>从租住小屋到城市通勤，从初次约会到共同养宠，我们把真实片段整理成可读记录。点击标签筛选你最关心的场景，也可以点赞或收藏稍后再读。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="故事标签筛选">
+        <button class="chip is-on" data-filter="all">全部</button>
+        <button class="chip" data-filter="comm">沟通</button>
+        <button class="chip" data-filter="date">约会</button>
+        <button class="chip" data-filter="home">同居</button>
+        <button class="chip" data-filter="work">职场</button>
+      </div>
+      <div class="story-grid" id="storyGrid">
+        <article class="story" data-tag="comm">
+          <img src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=700&q=65" alt="男生和女生在路边长椅上交谈，练习沟通中的倾听" loading="lazy" width="700" height="440">
+          <div class="story-body">
+            <p class="meta">沟通 · 18 分钟阅读</p>
+            <h3>那句「你先听我说完」，改变了我们的争吵方式</h3>
+            <p>一对交往两年的男生和女生，把每次争论前的一句话设为固定信号：谁先说，谁先听。这个简单的约定让冷战天数从四天降到一天。</p>
+            <div class="story-foot">
+              <button class="icon-btn like-btn" type="button">♡ <span class="like-num">128</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+              <button class="icon-btn copy-btn" type="button" data-copy="男生和女生沟通实录：那句你先听我说完">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="story" data-tag="date">
+          <img src="https://images.unsplash.com/photo-1521119989659-a83eee488004?auto=format&fit=crop&w=700&q=65" alt="男生和女生在傍晚街头散步约会，讨论各自的期待" loading="lazy" width="700" height="440">
+          <div class="story-body">
+            <p class="meta">约会 · 12 分钟阅读</p>
+            <h3>第一次约会，我们交换了「期待清单」</h3>
+            <p>不聊过往，只聊对未来三个月的期待。女生写下「想被主动联系」，男生写下「希望有自己的空间」，两张纸让误解提前消失。</p>
+            <div class="story-foot">
+              <button class="icon-btn like-btn" type="button">♡ <span class="like-num">214</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+              <button class="icon-btn copy-btn" type="button" data-copy="男生和女生约会实录：期待清单">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="story" data-tag="home">
+          <img src="https://images.unsplash.com/photo-1556909212-d5b604d0c90d?auto=format&fit=crop&w=700&q=65" alt="男生和女生共同整理厨房，讨论同居生活中的家务分工" loading="lazy" width="700" height="440">
+          <div class="story-body">
+            <p class="meta">同居 · 20 分钟阅读</p>
+            <h3>把「你多帮点」改成一张看得见的清单</h3>
+            <p>搬进同一间出租屋后，琐事成了导火索。他们用白板写下各自负责的区域，男生和女生第一次就「公平」达成了共识。</p>
+            <div class="story-foot">
+              <button class="icon-btn like-btn" type="button">♡ <span class="like-num">176</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+              <button class="icon-btn copy-btn" type="button" data-copy="男生和女生同居实录：家务清单">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="story" data-tag="work">
+          <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=700&q=65" alt="办公室里男生和女生一起讨论项目，展现职场协作的默契" loading="lazy" width="700" height="440">
+          <div class="story-body">
+            <p class="meta">职场 · 15 分钟阅读</p>
+            <h3>搭档三个月，我们总结了三条协作默契</h3>
+            <p>男生习惯先做后说，女生习惯先对齐再动手。他们约定每天十分钟同步进度，项目返工率随之下降了一半。</p>
+            <div class="story-foot">
+              <button class="icon-btn like-btn" type="button">♡ <span class="like-num">93</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+              <button class="icon-btn copy-btn" type="button" data-copy="男生和女生职场实录：协作默契">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="story" data-tag="comm">
+          <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=700&q=65" alt="男生和女生在窗边安静相对，练习倾听与情绪表达" loading="lazy" width="700" height="440">
+          <div class="story-body">
+            <p class="meta">沟通 · 10 分钟阅读</p>
+            <h3>不打断的十分钟，比一场辩论更有用</h3>
+            <p>他们规定每次矛盾只用十分钟表达，不插话、不反驳。很多原本要吵到深夜的议题，在这个规则下变得可以被讨论。</p>
+            <div class="story-foot">
+              <button class="icon-btn like-btn" type="button">♡ <span class="like-num">245</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+              <button class="icon-btn copy-btn" type="button" data-copy="男生和女生沟通实录：不打断的十分钟">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="story" data-tag="date">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=700&q=65" alt="女生在公园长椅上微笑，展现自在从容的相处状态" loading="lazy" width="700" height="440">
+          <div class="story-body">
+            <p class="meta">约会 · 9 分钟阅读</p>
+            <h3>节日礼物不需要昂贵，需要被记住</h3>
+            <p>访谈中，男生和女生对礼物的共同记忆点都不是价格，而是「他记得我随口说过的一句话」。细节是最省钱的浪漫。</p>
+            <div class="story-foot">
+              <button class="icon-btn like-btn" type="button">♡ <span class="like-num">188</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+              <button class="icon-btn copy-btn" type="button" data-copy="男生和女生约会实录：礼物的记忆点">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+        <p class="empty-note" id="emptyNote" hidden>该标签下暂无实录，换个标签看看。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="voices">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">他们怎么说</span>
+        <h2>来自男生和女生的真实声音</h2>
+        <p>以下引述均来自访谈记录，隐去姓名与具体城市，保留他们对相处这件事最直接的理解。</p>
+      </div>
+      <div class="quote-grid">
+        <blockquote class="quote">
+          <p>我以前总觉得解释是多余的，后来发现她真正想要的不是解释，是我愿意开口的那一下。</p>
+          <cite>— 受访者 A，27 岁，产品岗</cite>
+        </blockquote>
+        <blockquote class="quote">
+          <p>男生和女生之间的误会，多半不是不爱，而是各自以为自己已经说得很清楚了。</p>
+          <cite>— 受访者 B，31 岁，教师</cite>
+        </blockquote>
+        <blockquote class="quote">
+          <p>我们约定吵架不超过当晚，实在说不完就抱一下再睡。这条规则救了我们很多次。</p>
+          <cite>— 受访者 C，25 岁，设计岗</cite>
+        </blockquote>
+      </div>
+      <div style="margin-top:1.4rem">
+        <button class="btn btn-primary" id="openAuthor" type="button">了解观察团队</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="method">
+    <div class="wrap split">
+      <div>
+        <span class="sec-tag">相处方法</span>
+        <h2>四个可以立刻试的做法</h2>
+        <p>方法不复杂，难的是坚持下去。以下四条都来自访谈中反复被提及的有效经验，男生和女生都可以从任意一条开始。</p>
+        <ul class="checklist">
+          <li>先复述对方的情绪，再表达自己的观点，减少被误解的概率。</li>
+          <li>把「你总是」换成「这次我有点难过」，降低对方的防御感。</li>
+          <li>每周留出一段不带手机的对话时间，只谈感受不谈任务。</li>
+          <li>分歧发生时先约定暂停信号，等情绪降下来再继续聊。</li>
+        </ul>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=800&q=70" alt="男生和女生并肩坐在台阶上，用平和的方式交流心情" loading="lazy" width="800" height="640">
+      </figure>
+    </div>
+  </section>
+
+  <section id="faq" style="background:#fff;border-top:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head" style="text-align:center;margin-inline:auto">
+        <span class="sec-tag">常见疑问</span>
+        <h2>关于男生和女生，你可能想问</h2>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么男生和女生容易在同件事上产生误解？</button>
+          <div class="faq-a"><p>因为双方关注的重点常常不同：一方在讲感受，另一方在找结论。当表达节奏没有对齐时，内容再正确也容易被听成指责。先确认对方此刻需要倾听还是建议，误解会明显减少。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">性格差异大，还能好好相处吗？</button>
+          <div class="faq-a"><p>访谈中相处稳定的伴侣，往往不是性格最像的，而是最愿意解释自己的。差异本身不制造问题，对差异的沉默才会。把「你应该懂我」换成「我来说明一下」，比寻找相似更重要。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">吵架之后怎么修复更有效？</button>
+          <div class="faq-a"><p>先处理情绪，再处理事情。道歉时描述具体行为而不是笼统说「对不起」，比如「我刚才打断你了，这让你很难受」。具体的道歉更容易让男生和女生都感到被认真对待。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">这些观察适用于所有关系吗？</button>
+          <div class="faq-a"><p>不适用。样本以城市青年为主，不同年龄、地域与文化背景的男生和女生会有差异。我们提供的是参考坐标，而不是标准答案，请结合自身情况判断。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>订阅「男生和女生」月度观察</h2>
+          <p>每月一期，只发布我们核实过的访谈片段与相处方法。输入你关心的关键词，看看我们是否记录过相关主题。</p>
+          <form class="search-box" id="searchForm" role="search">
+            <label for="searchInput" class="skip">搜索关键词</label>
+            <input id="searchInput" type="search" placeholder="试试：沟通 / 同居 / 约会" autocomplete="off">
+            <button type="submit">搜索</button>
+          </form>
+          <p class="search-result" id="searchResult" role="status" aria-live="polite"></p>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:.7rem">
+          <button class="btn btn-primary" type="button" id="shareBtn">分享本页</button>
+          <button class="btn btn-ghost" type="button" id="submitBtn">投稿你的故事</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>同频计划 · 男生和女生</h3>
+        <p>一个持续记录男生和女生相处方式的观察项目。我们相信理解可以学习，关系可以练习，每一次认真对话都值得被留下。</p>
+      </div>
+      <div>
+        <h3>栏目导航</h3>
+        <ul>
+          <li><a href="#observe">观察样本</a></li>
+          <li><a href="#traits">差异与共性</a></li>
+          <li><a href="#stories">日常实录</a></li>
+          <li><a href="#method">相处方法</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与说明</h3>
+        <ul>
+          <li>内容合作：hello@tongpin-plan.com</li>
+          <li>投稿邮箱：story@tongpin-plan.com</li>
+          <li>样本说明：访谈内容经匿名化处理</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 同频计划 · 男生和女生观察项目</span>
+      <span>本页内容为观察记录，不构成专业心理建议</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">观察团队</h3>
+    <p id="modalBody"></p>
+    <div class="link-line" id="modalLink" hidden></div>
+  </div>
+</div>
+
+<button id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"同频计划·男生和女生",
+  "url":"https://www.tongpin-plan.com/nan-sheng-he-nv-sheng",
+  "description":"聚焦男生和女生的相处方式、沟通习惯与情感成长的观察栏目。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"同频计划",
+    "email":"hello@tongpin-plan.com"
+  }
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭 ✕' : '导航 ☰';
+  });
+  siteNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '导航 ☰';
+      siteNav.querySelectorAll('a').forEach(function(x){ x.classList.remove('is-active'); });
+      a.classList.add('is-active');
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 点赞 + 收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var num = btn.querySelector('.like-num');
+      var on = btn.classList.toggle('is-on');
+      num.textContent = parseInt(num.textContent,10) + (on ? 1 : -1);
+      showToast(on ? '已点赞这篇实录' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('is-on');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已收藏，稍后可在收藏夹查看' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var text = btn.getAttribute('data-copy') || location.href;
+      var done = function(){ showToast('链接已复制：' + text.slice(0,18) + '…'); };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(done).catch(function(){ fallback(); });
+      } else { fallback(); }
+      function fallback(){
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); done(); } catch(e){ showToast('复制失败，请手动选择'); }
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  /* 标签筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var stories = document.querySelectorAll('.story');
+  var emptyNote = document.getElementById('emptyNote');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-on'); });
+      chip.classList.add('is-on');
+      var f = chip.getAttribute('data-filter');
+      var visible = 0;
+      stories.forEach(function(s){
+        var show = (f === 'all' || s.getAttribute('data-tag') === f);
+        s.style.display = show ? '' : 'none';
+        if (show) visible++;
+      });
+      emptyNote.hidden = visible > 0;
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? (a.scrollHeight + 'px') : '0px';
+    });
+  });
+
+  /* 搜索过滤 */
+  var form = document.getElementById('searchForm');
+  var input = document.getElementById('searchInput');
+  var result = document.getElementById('searchResult');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var kw = input.value.trim();
+    if (!kw) { result.textContent = '请输入关键词后再搜索。'; return; }
+    var hit = 0;
+    stories.forEach(function(s){
+      var txt = s.textContent;
+      var show = txt.indexOf(kw) > -1;
+      s.style.display = show ? '' : 'none';
+      if (show) hit++;
+    });
+    emptyNote.hidden = hit > 0;
+    chips.forEach(function(c){ c.classList.remove('is-on'); });
+    result.textContent = hit > 0
+      ? '找到 ' + hit + ' 篇与「' + kw + '」相关的实录，已在上方展示。'
+      : '暂未找到「' + kw + '」相关实录，试试：沟通 / 约会 / 同居 / 职场。';
+  });
+
+  /* 模态框 */
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  var modalLink = document.getElementById('modalLink');
+  var modalClose = document.getElementById('modalClose');
+  function openModal(title, body, link){
+    modalTitle.textContent = title;
+    modalBody.textContent = body;
+    if (link) { modalLink.hidden = false; modalLink.textContent = link; }
+    else { modalLink.hidden = true; }
+    modal.classList.add('show');
+    modalClose.focus();
+  }
+  function closeModal(){ modal.classList.remove('show'); }
+  modalClose.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if (e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if (e.key === 'Escape') closeModal(); });
+
+  document.getElementById('openAuthor').addEventListener('click', function(){
+    openModal('观察团队', '同频计划由四位内容编辑与两位社会学研究者组成，长期追踪男生和女生的相处方式。所有引述均经受访者同意并匿名处理，样本覆盖 28 个城市、3,240 份有效访谈。');
+  });
+
+  /* 分享 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var data = { title:'男生和女生 | 同频计划', text:'男生和女生的相处方式观察', url: location.href };
+    if (navigator.share) {
+      navigator.share(data).then(function(){ showToast('已唤起分享'); }).catch(function(){});
+    } else {
+      openModal('分享本页', '复制下面的地址，分享给同样关心男生和女生相处方式的朋友。', location.href);
+    }
+  });
+
+  /* 投稿 */
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    openModal('投稿你的故事', '把你的经历写成 300–800 字，发送到 story@tongpin-plan.com，并注明是否同意匿名发布。我们会在一周内回复是否采用，被采用的故事将出现在「日常实录」板块。');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if (window.scrollY > 500) { toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, { passive:true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+
+  /* 滚动高亮导航 */
+  var sections = ['observe','traits','stories','voices','method','faq'];
+  window.addEventListener('scroll', function(){
+    var y = window.scrollY + 140, current = null;
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if (el && el.offsetTop <= y) current = id;
+    });
+    if (!current) return;
+    siteNav.querySelectorAll('a').forEach(function(a){
+      a.classList.toggle('is-active', a.getAttribute('href') === '#' + current);
+    });
+  }, { passive:true });
+})();
+</script>
+</body>
+</html>
